@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.chatwatch.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["ChatHudMixin", "ChatHudAccessor", "ChatScreenMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
